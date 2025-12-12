@@ -1,0 +1,43 @@
+/* Estilo para botón verde moderno */
+.botonVerde {
+    -fx-background-color: #3cb371;        /* Verde tipo "MediumSeaGreen" */
+    -fx-text-fill: white;                 /* Texto blanco */
+    -fx-font-family: "Segoe UI Semibold"; /* Fuente agradable y moderna */
+    -fx-font-size: 16px;                  /* Tamaño de fuente */
+    -fx-padding: 10 20;                   /* Relleno interno */
+    -fx-background-radius: 8;             /* Bordes redondeados */
+    -fx-cursor: hand;                     /* Cursor mano al pasar */
+    -fx-font-weight: bold;
+}
+
+/* Hover (cuando el mouse pasa por encima) */
+.botonVerde:hover {
+    -fx-background-color: #2e8b57;        /* Verde más oscuro */
+}
+
+/* Botón desactivado */
+.botonVerde:disabled {
+    -fx-background-color: #8fbc8f;        /* Verde apagado */
+    -fx-opacity: 0.6;
+}/* Estilo para botón verde moderno */
+.botonVerde {
+    -fx-background-color: #3cb371;        /* Verde tipo "MediumSeaGreen" */
+    -fx-text-fill: white;                 /* Texto blanco */
+    -fx-font-family: "Segoe UI Semibold"; /* Fuente agradable y moderna */
+    -fx-font-size: 16px;                  /* Tamaño de fuente */
+    -fx-padding: 20;                      /* Relleno interno */
+    -fx-background-radius: 8;             /* Bordes redondeados */
+    -fx-cursor: hand;                     /* Cursor mano al pasar */
+    -fx-font-weight: bold;
+}
+
+/* Hover (cuando el mouse pasa por encima) */
+.botonVerde:hover {
+    -fx-background-color: #2e8b57;        /* Verde más oscuro */
+}
+
+/* Botón desactivado */
+.botonVerde:disabled {
+    -fx-background-color: #8fbc8f;        /* Verde apagado */
+    -fx-opacity: 0.6;
+}

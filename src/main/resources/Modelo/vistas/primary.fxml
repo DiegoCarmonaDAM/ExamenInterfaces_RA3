@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.embed.swing.SwingNode?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.Pane?>
+<?import javafx.scene.layout.VBox?>
+
+<VBox alignment="CENTER" prefHeight="361.0" prefWidth="582.0" spacing="20.0" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="Controladores.PrimaryController">
+   <padding>
+      <Insets bottom="20.0" left="20.0" right="20.0" top="20.0" />
+   </padding>
+   <children>
+      <Pane prefHeight="348.0" prefWidth="542.0">
+         <children>
+            <Label layoutX="34.0" layoutY="14.0" text="Nombre:" />
+            <Label layoutX="34.0" layoutY="51.0" text="Apellido:" />
+            <TextField fx:id="tfNombre" layoutX="105.0" layoutY="10.0" />
+            <TextField fx:id="tfTelefono" layoutX="105.0" layoutY="47.0" />
+            <Button fx:id="bEnviar" layoutX="179.0" layoutY="148.0" mnemonicParsing="false" styleClass="botonVerde" text="Enviar" />
+            <Button fx:id="bCancelar" layoutX="271.0" layoutY="148.0" mnemonicParsing="false" text="Cancelar" />
+            <Label layoutX="42.0" layoutY="92.0" text="Email:" />
+            <TextField fx:id="tfEmail" layoutX="105.0" layoutY="88.0" />
+            <ImageView fx:id="img" fitHeight="17.0" fitWidth="21.0" layoutX="261.0" layoutY="51.0" pickOnBounds="true" preserveRatio="true" />
+            <SwingNode fx:id="sn" layoutX="253.0" layoutY="239.0" />
+         </children>
+      </Pane>
+   </children>
+</VBox>
